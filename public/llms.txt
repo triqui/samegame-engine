@@ -26,6 +26,7 @@ Key facts for integration:
 - [Live demos](https://triqui.github.io/samegame-engine/examples/): basic board, complex tiles, regions, gravity, rotation, endless mode
 - [Phaser 4 tutorial](https://emanueleferonato.com/2026/04/09/phaser-4-html5-samegame-powered-by-samegame-engine-a-headless-typescript-class/): complete game built on the engine, playable at https://triqui.itch.io/samegame
 - [NacatamalOn tutorial](https://emanueleferonato.com/2026/10/20/nacatamalon-html5-samegame-powered-by-samegame-engine-a-headless-typescript-class/): the same game with a different renderer, playable at https://triqui.itch.io/samegamenaca
+- [Blockarelli](https://triqui.itch.io/blockarelli): Phaser 4 puzzle in endless mode that sets the gravity before each move and asks for groups of three
 
 ## Optional
 
